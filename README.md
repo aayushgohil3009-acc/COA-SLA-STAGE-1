@@ -1,4 +1,5 @@
 # COA-SLA-STAGE-1
+
 # 🖥️ Cache Memory in Computer Architecture
 
 ### *A Self-Learning Article for Computer Architecture (CSCOR2MD201)*
